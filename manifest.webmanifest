@@ -1,0 +1,48 @@
+{
+ "id": "./",
+ "name": "Гайд RELL Seas",
+ "short_name": "RELL Seas",
+ "description": "Фанатский гайд по игре RELL Seas",
+ "lang": "ru",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0d2436",
+ "theme_color": "#0d2436",
+ "icons": [
+  {
+   "src": "img/app-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "img/app-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "img/app-mask.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Билд",
+   "url": "./#build"
+  },
+  {
+   "name": "Фрукты",
+   "url": "./#all-fruits"
+  },
+  {
+   "name": "Боссы",
+   "url": "./#all-bosses"
+  },
+  {
+   "name": "Новости",
+   "url": "./#news"
+  }
+ ]
+}
